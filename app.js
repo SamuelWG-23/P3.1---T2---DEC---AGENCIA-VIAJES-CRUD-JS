@@ -10,40 +10,6 @@ class viaje {
     }
 }
 
-class vuelo extends viaje {
-    constructor(codigo, destino, precio, aerolinea, duracion) {
-        super(codigo, destino, precio);
-        this.aerolinea = aerolinea;//aerolinea: string (Nombre de la aerolínea)
-        this.duracion = duracion;//duracion: number (Duración del vuelo en horas)
-    }
-    getInfo() {
-        return `${super.getInfo()}, Aerolínea: ${this.aerolinea}, Duración: ${this.duracion} horas`;
-    }
-
-}
-
-class hotel extends viaje {
-    constructor(codigo, destino, precio, estrellas, tipoHabitacion) {
-        super(codigo, destino, precio);
-        this.estrellas = estrellas;//estrellas: number (Número de estrellas del hotel)
-        this.tipoHabitacion = tipoHabitacion;//tipoHabitacion: string (Tipo de habitación: "Doble", "Individual", etc.)
-    }
-    getInfo() {
-        return `${super.getInfo()}, Hotel ${this.estrellas} estrellas, Habitación: ${this.tipoHabitacion}`;
-    }
-}
-
-class paquete extends viaje {
-    constructor(codigo, destino, precio, vuelo, hotel) {
-        super(codigo, destino, precio);
-        this.vuelo = vuelo;//vuelo: Vuelo (Objeto de la clase Vuelo)
-        this.hotel = hotel;//hotel: Hotel (Objeto de la clase Hotel)
-    }
-    getInfo() {
-        return `${super.getInfo()}\n - Vuelo: ${this.vuelo.getInfo()}\n - Hotel: ${this.hotel.getInfo()}`;
-    }
-}
-
 class cliente {
     constructor(nombre, apellido, email, telefono) {
         this.nombre = nombre;//nombre: string (Nombre del cliente)
@@ -66,11 +32,11 @@ class reserva {
     }
 }
 
-
-
-
-
-
+const fname = document.getElementById("fname");
+const lname = document.getElementById("lname");
+const email = document.getElementById("email");
+const number = document.getElementById("number");
+const tboody = document.getElementById("tbody")
 
 
 

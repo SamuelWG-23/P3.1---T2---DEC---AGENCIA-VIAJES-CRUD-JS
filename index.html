@@ -6,7 +6,19 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
-<table class="table">
+
+<form>
+  <label for="fname"></label><br>
+  <input type="text" id="fname" name="fname" placeholder="First name:"><br>
+  <label for="lname"></label><br>
+  <input type="text" id="lname" name="lname" placeholder="Last name:"> <br><br>
+  <input type="text" id="email" name="fname" placeholder="Email:"><br>
+  <label for="lname"></label><br>
+  <input type="text" id="number" name="lname" placeholder="Number:">
+</form><br>
+<button type="añadir" id="clienteAñadir">Añadir</button><br>
+<br>
+<table class="table" id="table">
   <thead class="table-dark">
     <tr>
       <th scope="col">Nombre</th>
@@ -16,10 +28,21 @@
       <th scope="col">Acciones</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody id="tbody">
   </tbody>
-</table>
-<table class="table">
+</table> <br> <br><br>
+<form>
+  <label for="fname"></label><br>
+  <input type="text" id="code" name="fname" placeholder="Code"><br>
+  <label for="lname"></label><br>
+  <input type="text" id="destiny" name="lname" placeholder="Destiny"> <br>
+  <label for="fname"></label><br>
+  <input type="text" id="price" name="fname" placeholder="Price"><br>
+  <label for="lname"></label><br>
+  <input type="text" id="type" name="lname" placeholder="Type">
+</form>
+<br><button type="añadir" id="clienteAñadir">Añadir</button><br><br>
+<table class="table" id="table">
   <thead class="table-dark">
     <tr>
       <th scope="col">Código</th>
@@ -29,10 +52,18 @@
       <th scope="col">Acciones</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody id="tbody">
   </tbody>
-</table>
-<table class="table">
+</table><br><br>
+<form>
+  <label for="fname"></label><br>
+  <input type="text" id="client" name="fname" placeholder="Client"><br>
+  <label for="lname"></label><br>
+  <input type="text" id="travel" name="lname" placeholder="Travel"><br>
+  <label for="fname"></label><br>
+  <input type="text" id="date" name="fname" placeholder="Date"><br>
+</form> <br><button type="añadir" id="clienteAñadir">Añadir</button><br><br>
+<table class="table" id="table">
   <thead class="table-dark">
     <tr>
       <th scope="col">Cliente</th>
@@ -41,13 +72,9 @@
       <th scope="col">Acciones</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody id="tbody">
   </tbody>
 </table>
-
-
-
-
 
 
 <script src="app.js"></script>
